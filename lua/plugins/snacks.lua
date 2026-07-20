@@ -24,7 +24,7 @@ return {
             hidden = true,
             ignored = true,
             ft = { "vue", "php", "log" },
-            exclude = { "node_modules/*" },
+            exclude = { "node_modules/*", "runtime/temp/*" },
           })
         end,
         desc = "phpstorm search all files",

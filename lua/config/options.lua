@@ -10,3 +10,5 @@ vim.g.root_spec = { "lsp", { ".git" }, "cwd" }
 vim.lsp.set_log_level(vim.lsp.log.ERROR)
 -- 关闭系统剪切板
 vim.o.clipboard = ""
+vim.keymap.set({ "n", "x" }, "gy", '"+y')
+vim.keymap.set({ "n", "x" }, "gp", '"+p')
